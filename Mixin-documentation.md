@@ -1,4 +1,4 @@
-##background-zoom
+## background-zoom
 
 Applied to an element, this sets a background image and hover state.
 
