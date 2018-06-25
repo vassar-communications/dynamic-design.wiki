@@ -3,7 +3,7 @@ Some of the more versatile mixins use [Sass maps](https://webdesign.tutsplus.com
 
 ## background-zoom
 
-Applied to an element, this sets a background image and hover state.
+Applied to an element, this sets a background image and hover state. Invoke this in the main element selector itself, not the hover state—this mixin requires some pre-hover setup, and will generate its own hover state.
 
 ```
 .tile {
