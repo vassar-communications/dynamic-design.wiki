@@ -17,4 +17,9 @@ Applied to an element, this sets a background image and hover state. Invoke this
 	@include background-zoom($zoom-settings);
 }
 ```
-
+### Options
+* `background-image`: `[image URL]`. Path to the image
+* `fade-initial`: `[0–1]`. Sets the initial image opacity
+* `fade-hover`:  `[0–1]`. Sets the image opacity on hover (useful if text is being revealed that the image might interfere with)
+* `direction`: `[out | in]`. Specifies if the image zooms in or out.
+* `zoom`: `[1+]`. The amount by which the image zooms in. Should be an integer 1 or larger.
