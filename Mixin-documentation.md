@@ -2,6 +2,29 @@ Some of the more versatile mixins use [Sass maps](https://webdesign.tutsplus.com
 
 Mixins where most or all of the parameters are required use standard parameters.
 
+## underline-on-hover($settings)
+
+*Apply to:* Anchor tag
+*What it does:* This displays an animated underline under a link. Links contained in other text should have underlines in their default state, so this mixin is best for links where default underlines aren't necessary, such as nav.
+
+```
+a {
+   $settings: (
+      direction: ltr,
+      underline-color: #000,
+      speed: 0.2s,
+   );
+
+   underline-on-hover($settings) {
+}
+```
+
+#### Options
+* `direction`: `[ltr | rtl | center]`. Specifies the direction in which the underline moves.
+* `underline-color`: What it sounds like. Can be hex or RGBA.
+* `speed`: The speed of the transition.
+
+
 
 ## background-zoom($settings)
 
