@@ -5,6 +5,7 @@ Mixins where most or all of the parameters are required use standard parameters.
 ## underline-on-hover($settings)
 
 *Apply to:* Anchor tag
+
 *What it does:* This displays an animated underline under a link. Links contained in other text should have underlines in their default state, so this mixin is best for links where default underlines aren't necessary, such as nav.
 
 ```
