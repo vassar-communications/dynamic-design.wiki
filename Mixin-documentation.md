@@ -63,3 +63,19 @@ This shifts an element a certain distance. Preferable to just using `translate()
 #### Options
 * `distance`: `3px, 0.4em, etc`. Distance specified in any unit.
 * `direction`: `up, down, left, right`.
+
+## zoom-in($settings)
+
+This applies a zoom to an element on pageload.
+```
+.tile {
+	$zoom-settings: (
+		fade-initial: 0.6,
+		fade-hover: 0.3,
+		direction: out,
+		background-image: 'image.jpg',
+		zoom: 1.1,
+	);
+	@include background-zoom($zoom-settings);
+}
+```
