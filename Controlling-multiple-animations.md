@@ -19,3 +19,24 @@ Invoke `sequence()` in the selector for the items to be sequenced, not the eleme
 * `gap`: A duration of time specified in seconds. This is the amount of time between Item X animation's triggering and Item Y's animation triggering.
 * `offset`: A duration of time specified in seconds. This delays the entire sequence.
 * `max-items`: Unless you're trying to animate an unusually large number of items, you won't need to change this. sequence() can't actually know how many items there are, so it runs a loop that creates a set of `:nth-child` selectors. The default number created is twenty. If you're trying to animate 21 items, you'd need to set `max-items` to 21—otherwise you can leave it alone.
+
+
+## order()
+
+Order allows you to specify an exact order in which animations are triggered.
+
+*Note:* Before you can use this, you need to add the `$DD_sequential-delay` variable to your `config` file and set it to something in seconds, say `0.4s`. `$DD_sequential-delay` determines the amount of time between the start of each animation. (The length of the actual animations don't count here—if an element's animation is longer than `$DD_sequential-delay`, the next animation will fire even if an element is still animating.)
+
+#### Usage
+
+```
+.header {
+	@include order(1);
+}
+.nav {
+	@include order(2);
+}
+.content {
+	@include order(3);
+}
+```
