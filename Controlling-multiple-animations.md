@@ -20,6 +20,7 @@ Invoke `sequence()` in the selector for the items to be sequenced, not the eleme
 * `offset`: A duration of time specified in seconds. This delays the entire sequence.
 * `max-items`: Unless you're trying to animate an unusually large number of items, you won't need to change this. sequence() can't actually know how many items there are, so it runs a loop that creates a set of `:nth-child` selectors. The default number created is twenty. If you're trying to animate 21 items, you'd need to set `max-items` to 21—otherwise you can leave it alone.
 
+----
 
 ## order()
 
