@@ -16,6 +16,6 @@ Invoke `sequence()` in the selector for the items to be sequenced, not the eleme
 
 #### Options
 
-* `gap`: A duration of time specified in seconds. This is the amount of time before the next animation fires.
+* `gap`: A duration of time specified in seconds. This is the amount of time between Item X animation's triggering and Item Y's animation triggering.
 * `offset`: A duration of time specified in seconds. This delays the entire sequence.
 * `max-items`: Unless you're trying to animate an unusually large number of items, you won't need to change this. sequence() can't actually know how many items there are, so it runs a loop that creates a set of `:nth-child` selectors. The default number created is twenty. If you're trying to animate 21 items, you'd need to set `max-items` to 21—otherwise you can leave it alone.
