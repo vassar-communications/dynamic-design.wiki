@@ -2,9 +2,4 @@ A well-animated site rarely relies on one single animation; the real power of an
 
 ## sequence()
 
-Sequence applies an animation sequentially to a set of items.
-
-*Example*: 
-
-<iframe height='382' scrolling='no' title='Sequence example' src='//codepen.io/vassar/embed/preview/ejyPLe/?height=382&theme-id=dark&default-tab=html,result&embed-version=2' frameborder='no' allowtransparency='true' allowfullscreen='true' style='width: 100%;'>See the Pen <a href='https://codepen.io/vassar/pen/ejyPLe/'>Sequence example</a> by Vassar (<a href='https://codepen.io/vassar'>@vassar</a>) on <a href='https://codepen.io'>CodePen</a>.
-</iframe>
+Sequence applies an animation sequentially to a set of items. [Codepen example](https://codepen.io/vassar/pen/ejyPLe)
