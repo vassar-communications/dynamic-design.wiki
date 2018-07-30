@@ -6,5 +6,5 @@ Sequence applies an animation sequentially to a set of items.
 
 *Example*: 
 
-<p data-height="382" data-theme-id="dark" data-slug-hash="ejyPLe" data-default-tab="html,result" data-user="vassar" data-pen-title="Sequence example" data-preview="true" class="codepen">See the Pen <a href="https://codepen.io/vassar/pen/ejyPLe/">Sequence example</a> by Vassar (<a href="https://codepen.io/vassar">@vassar</a>) on <a href="https://codepen.io">CodePen</a>.</p>
-<script async src="https://static.codepen.io/assets/embed/ei.js"></script>
+<iframe height='382' scrolling='no' title='Sequence example' src='//codepen.io/vassar/embed/preview/ejyPLe/?height=382&theme-id=dark&default-tab=html,result&embed-version=2' frameborder='no' allowtransparency='true' allowfullscreen='true' style='width: 100%;'>See the Pen <a href='https://codepen.io/vassar/pen/ejyPLe/'>Sequence example</a> by Vassar (<a href='https://codepen.io/vassar'>@vassar</a>) on <a href='https://codepen.io'>CodePen</a>.
+</iframe>
