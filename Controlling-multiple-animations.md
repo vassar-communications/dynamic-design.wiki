@@ -2,7 +2,7 @@ A well-animated site rarely relies on one single animation; the real power of an
 
 ## sequence()
 
-Sequence applies an animation sequentially to a set of items. [Codepen example](https://codepen.io/vassar/pen/ejyPLe)
+Sequence applies an animation sequentially to a set of items. This would be particularly useful for things like blog posts, photos in a grid, or nav items. [Codepen example](https://codepen.io/vassar/pen/ejyPLe).
 
 #### Usage
 Invoke `sequence()` in the selector for the items to be sequenced, not the element containing the items.
@@ -13,3 +13,9 @@ Invoke `sequence()` in the selector for the items to be sequenced, not the eleme
 	@include sequence();
 }
 ```
+
+#### Options
+
+`gap`: A duration of time specified in seconds. This is the amount of time before the next animation fires.
+`offset`: A duration of time specified in seconds. This delays the entire sequence.
+`max-items`: Unless you're trying to animate an unusually large number of items, you won't need to change this. sequence() can't actually know how many items there are, so it runs a loop that creates a set of `:nth-child` selectors. The default number created is twenty. If you're trying to animate 21 items, you'd need to set `max-items` to 21—otherwise you can leave it alone.
