@@ -3,3 +3,13 @@ A well-animated site rarely relies on one single animation; the real power of an
 ## sequence()
 
 Sequence applies an animation sequentially to a set of items. [Codepen example](https://codepen.io/vassar/pen/ejyPLe)
+
+#### Usage
+Invoke `sequence()` in the selector for the items to be sequenced, not the element containing the items.
+
+```
+.item {
+	@include the-animation-youre-using();
+	@include sequence();
+}
+```
