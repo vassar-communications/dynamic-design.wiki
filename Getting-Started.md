@@ -13,4 +13,30 @@ I'm still working on this.
 
 ## Some conventions
 #### Sass maps
-Dynamic Design mixins use [Sass maps](https://webdesign.tutsplus.com/tutorials/an-introduction-to-sass-maps-usage-and-examples--cms-22184) instead of the usual parameters. 
+Dynamic Design mixins use [Sass maps](https://webdesign.tutsplus.com/tutorials/an-introduction-to-sass-maps-usage-and-examples--cms-22184) instead of the usual parameters. This is a much more flexible approach than a series of parameters:
+
+* Options can be specified as needed, or left out entirely. Each Dynamic Design mixin includes its own defaults, so a mixin can be invoked without specifying any additional properties.
+* Options can be added in the future without changing any already written code.
+
+
+In practice, here's what that looks like:
+
+```
+// You can include an animation like this...
+.animate-me {
+    @include some-animation();
+}
+
+// Or, if you want to customize it, like this!
+
+.animate-me {
+    $settings: (
+        duration: 3s,
+        distance: 1em,
+        opacity: 0.4,
+    );
+
+    @include some-animation($settings);
+}
+
+```
