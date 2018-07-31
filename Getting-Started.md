@@ -5,7 +5,7 @@
 1. Make sure the framework is active. It should be by default. If you run into trouble, though, open the CodeKit settings (gear icon) and go to "CodeKit Frameworks", under "Frameworks". There should be an item named "dynamic-design", and the box next to it should be checked.
 1. At this point, you can import Dynamic Design into your project as though it's a local file: `@import "~dynamic-design";`
 
-#### Configuration
+#### How to use this
 
 I'm still working on this.
 
@@ -39,4 +39,23 @@ In practice, here's what that looks like:
     @include some-animation($settings);
 }
 
+```
+
+For each mixin, I've specified a whole set of options. To use one or all of them:
+
+*1. Create a new Sass map.* To avoid conflicts, give it a name specific to what it's applied to: 
+
+```
+$header-anim-settings: (
+);
+```
+
+*2. Add the options, one per line.*
+
+```
+$header-anim-settings: (
+    duration: 3s,
+    distance: 1em,
+    opacity: 0.4,
+);
 ```
