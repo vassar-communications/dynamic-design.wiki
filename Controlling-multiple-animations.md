@@ -11,7 +11,24 @@ A well-animated site rarely relies on one single animation; the real power of an
 Sequence applies an animation sequentially to a set of items. This would be particularly useful for things like blog posts, photos in a grid, or nav items. [Codepen example](https://codepen.io/vassar/pen/ejyPLe).
 
 #### Usage
-Invoke `sequence()` in the selector for the items to be sequenced, not the element containing the items.
+Invoke `sequence()` in a child element with siblings, not a parent element or a child element with no siblings. `sequence()` uses `nth-child`, so it has to be invoked on an element where it can iterate across the other children.
+
+So for a structure as follows, where you want each link to fade in sequentially, invoke `sequence()` on `li`, not `ul` or `a`.
+
+```
+<ul>
+	<li>
+		<a href="">Item 1</a>
+	</li>
+	<li>
+		<a href="">Item 2</a>
+	</li>
+	<li>
+		<a href="">Item 3</a>
+	</li>
+</ul>
+```
+
 
 ```
 .item {
